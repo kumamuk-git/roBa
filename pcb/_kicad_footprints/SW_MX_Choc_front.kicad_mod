@@ -1418,37 +1418,26 @@
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(uuid "f290d40a-d76a-4695-8acb-73803a8ad2ea")
 	)
-	(model "D:/Github/keyswitch_model/socket/step/choc.step"
+	(model "D:/DIY_keyboard/kicad/lib/keyswitch-kicad-library/3dmodels/3d-library.3dshapes/SW_Hotswap_Kailh_Choc_V1.stp"
 		(offset
-			(xyz 0 6 1.75)
+			(xyz 0 0 -1.6)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz 0 180 180)
+			(xyz 0 180 0)
 		)
 	)
-	(model "D:/Github/keyswitch_model/socket/step/mx.step"
+	(model "D:/DIY_keyboard/kicad/lib/keyswitch-kicad-library/3dmodels/3d-library.3dshapes/SW_Hotswap_Kailh_MX.stp"
 		(offset
-			(xyz -3.75 -2.5 1.75)
+			(xyz 0 0 -1.75)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz 0 -180 180)
-		)
-	)
-	(model "D:/Github/keyswitch_model/mx/silent_alpaca/step/silent_alpaca.step"
-		(offset
-			(xyz 0 0 -1.5)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz 0 180 -180)
+			(xyz -180 0 0)
 		)
 	)
 )
