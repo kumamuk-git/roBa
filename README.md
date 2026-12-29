@@ -1,6 +1,8 @@
 # roBa
 roBaは[keyball](https://github.com/Yowkees/keyball/)に影響を受けたワイヤレスキーボードです  
-![alt text](doc/img/roba.png)
+
+![白いケースとキーキャップを装着した左右分割キーボード roBa](doc/img/roba_v4.png)
+
 特徴:
 + ZMK firmwareによるbluetooth(BLE)対応
 + 分割カラムスタッガード配列(キー数:42)
@@ -13,17 +15,17 @@ roBaは[keyball](https://github.com/Yowkees/keyball/)に影響を受けたワイ
 
 ## Build Guide
 
-ビルドガイドは[こちら](https://github.com/kumamuk-git/roBa/blob/main/doc/v3/buildguide_v3.md)
+[ビルドガイド v4](doc/v4/buildguide_v4.md)
 
 ## Firmware
 
-ファームウェアのリポジトリは[こちら](https://github.com/kumamuk-git/zmk-config-roBa)  
+- [roBa v2.0.0 のダウンロード](https://github.com/kumamuk-git/zmk-config-roBa/releases/tag/v2.0.0) · [左右への書込み手順](doc/v4/buildguide_v4.md#5ファームウェアの書込み)
+- [DYA Studio でキーマップを編集する手順](doc/v4/buildguide_v4.md#6キーマップの編集)
+- [ファームウェアのリポジトリ](https://github.com/kumamuk-git/zmk-config-roBa)
+
+[ZMK Studio](https://zmk.studio/) でもキーマップを編集できます。
+
 デフォルトでは以下のように設定されています
 + オートマウスレイヤー：4
 + スクロールレイヤー：5  
 + CPI：400
-
-ファームウェア、キーマップの編集手順は[こちら](https://github.com/kumamuk-git/roBa/blob/main/doc/v3/buildguide_v3.md#6%E3%82%AD%E3%83%BC%E3%83%9E%E3%83%83%E3%83%97%E3%81%AE%E7%B7%A8%E9%9B%86)  
-（ZMK STUDIOでもキーマップ編集可能）
-
-
