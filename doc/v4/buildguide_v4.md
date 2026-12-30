@@ -49,8 +49,7 @@ TKX2026販売分～
 | ケース(左右)                  | 1組 | 3Dプリント品|
 | リセットボタン用スティック    | 2本 | 3Dプリント品|
 | 電源スイッチキャップ          | 2本 | 3Dプリント品|
-| トラックボールケース          | 1個 | 3Dプリント品|
-| Φ2 セラミックボール          | 3個 | トラックボールケースに取り付け済み |
+| トラックボールケース          | 1個 | 3Dプリント品 ベアリング取付済み|
 | トラックボール読取り基板      | 1枚 | |
 | トラックボール読取りセンサ    | 1個 | PMW3610|
 | 読取りセンサ用レンズ          | 1個 | |
@@ -114,7 +113,8 @@ TKX2026販売分～
 | テスター||
 | ペンチ||
 
-※はんだ付けに不慣れな場合は[こちらの練習基板](https://shop.talpkeyboard.com/products/xiao-practice-board?srsltid=AfmBOorD9UDPbBe-PfrL-WXPXtLGYbIb1FaJLrHtgnWY-idmJSjyx2CD)でマイコンのはんだ付けを練習してから挑むと良いかと思います。
+> [!TIP]
+> はんだ付けに不慣れな場合は[こちらの練習基板](https://shop.talpkeyboard.com/products/xiao-practice-board?srsltid=AfmBOorD9UDPbBe-PfrL-WXPXtLGYbIb1FaJLrHtgnWY-idmJSjyx2CD)でマイコンのはんだ付けを練習してから挑むと良いかと思います。
 
 <a id="anchor22"></a>  
 
