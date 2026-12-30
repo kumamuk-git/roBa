@@ -120,7 +120,7 @@ TKX2026販売分～
 
 ### 2-2．ファームウェア
 
-左右の XIAO nRF52840 に、[roBa v2.0.1](https://github.com/kumamuk-git/zmk-config-roBa/releases/tag/v2.0.1) のファームウェアを書き込みます。
+左右の XIAO nRF52840 に、[roBa の最新ファームウェア](https://github.com/kumamuk-git/zmk-config-roBa/releases/latest)を書き込みます。
 データ通信に対応した USB Type-C ケーブルを用意してください。書込み手順は[第5章](#5ファームウェアの書込み)で説明します。
 
 書込み後は、[DYA Studio](https://studio.dya.cormoran.works/) でキーマップを編集できます。GitHub アカウントやファームウェアの再ビルドは不要です。
@@ -365,7 +365,7 @@ v2から基板に直付けになりました。
 
 ### 5-1．ファームウェアのダウンロード
 
-[roBa v2.0.1 のリリースページ](https://github.com/kumamuk-git/zmk-config-roBa/releases/tag/v2.0.1)を開き、ページ下部の「Assets」から [roBa-v2.0.1.zip](https://github.com/kumamuk-git/zmk-config-roBa/releases/download/v2.0.1/roBa-v2.0.1.zip) をダウンロードして展開します。
+[最新リリースのページ](https://github.com/kumamuk-git/zmk-config-roBa/releases/latest)を開き、ページ下部の「Assets」から `roBa-v` で始まる ZIP ファイルをダウンロードして展開します。「Source code (zip)」は使いません。
 
 次の3つのファイルのうち、初めて書き込むときに使うのは **右用と左用の2つ** です。
 
@@ -378,13 +378,14 @@ v2から基板に直付けになりました。
 > [!WARNING]
 > **通常の書込みでは `settings_reset` を使わないでください。** 保存したキーマップや設定、Bluetooth のペアリング情報が消えます。
 
-旧版から更新する場合は、現在使っている左右の UF2 を保管してください。Studio で保存した配列や設定は UF2 に含まれないので、別途[バックアップ](https://github.com/kumamuk-git/zmk-config-roBa/blob/v2.0.1/docs/usage.md#バックアップと復旧)を取ってから更新してください。
+旧版から更新する場合は、現在使っている左右の UF2 を保管してください。Studio で保存した配列や設定は UF2 に含まれないので、別途[バックアップ](https://github.com/kumamuk-git/zmk-config-roBa/blob/main/docs/usage.md#バックアップと復旧)を取ってから更新してください。
 
 <a id="anchor52"></a>
 
 ### 5-2．ファームウェアの書込み
 
-**v2.0.0 から v2.0.1 に更新する場合は、右側だけで完了します。** 手順1〜3を終えたら、[動作確認](#5-3動作確認)に進んでください。初めて書き込む場合や v2.0.0 より前のバージョンから更新する場合は、手順5まで進めて左右に書き込みます。
+- **初めて書き込む場合**は、手順1〜5で左右に書き込みます。
+- **更新する場合**は、[最新リリースの説明](https://github.com/kumamuk-git/zmk-config-roBa/releases/latest)で、現在のバージョンからの更新に必要な作業を確認してください。右側だけでよいと記載されている場合は、手順1〜3を終えたら[動作確認](#5-3動作確認)に進みます。
 
 1. **右側だけ** を USB ケーブルで PC に接続します。
 2. XIAO のリセットボタンを **素早く2回** 押します。PC に「XIAO SENSE」などの名前で USB ドライブが表示されます。
@@ -399,7 +400,7 @@ v2から基板に直付けになりました。
 まずは **右側を USB で PC に接続** して、左右のキーとロータリーエンコーダ、トラックボールの動作を確認しましょう。
 左右は常に Bluetooth で通信します。左側だけを PC に接続しても、キー入力は PC に届きません。
 
-- [初期配列](https://github.com/kumamuk-git/zmk-config-roBa/blob/v2.0.1/README.md#初期配列)では、ボールを動かすとマウスレイヤー（4）に切り替わります。<kbd>I</kbd> を押しながらボールを動かすとスクロール（レイヤー5）できます。
+- [初期配列](https://github.com/kumamuk-git/zmk-config-roBa/blob/main/README.md#初期配列)では、ボールを動かすとマウスレイヤー（4）に切り替わります。<kbd>I</kbd> を押しながらボールを動かすとスクロール（レイヤー5）できます。
 - 無線で使う場合は USB ケーブルを抜き、PC の Bluetooth 設定で「roBa」を選んでペアリングします。
 
 <a id="anchor6"></a>
@@ -429,7 +430,7 @@ v2から基板に直付けになりました。
 
 試したキーだけを戻すには、同じ位置をもう一度クリックして <kbd>Q</kbd> を選び直します。すでに保存していた場合は、戻したあとにもう一度「保存」を押してください。
 
-DYA Studio ではトラックボールの感度やロータリーエンコーダの動作も調整できます。詳しくは[Studio の使い方と復旧手順](https://github.com/kumamuk-git/zmk-config-roBa/blob/v2.0.1/docs/usage.md)を参照してください。
+DYA Studio ではトラックボールの感度やロータリーエンコーダの動作も調整できます。詳しくは[Studio の使い方と復旧手順](https://github.com/kumamuk-git/zmk-config-roBa/blob/main/docs/usage.md)を参照してください。
 
 <a id="anchor7"></a>
 
@@ -441,7 +442,7 @@ DYA Studio ではトラックボールの感度やロータリーエンコーダ
 2. 左側だけが反応しない場合は、[手順5-1](#5-1ファームウェアのダウンロード)の表で左右のファイルとバージョンを確認し、左右を近づけて両方を再起動します。
 3. USB で両側が動く場合は、Bluetooth の接続先が合っているか確認します。特定の端末だけにつながらないときは、その端末と再ペアリングしてください。
 
-左右がどうしてもつながらない場合のみ、[バックアップと復旧](https://github.com/kumamuk-git/zmk-config-roBa/blob/v2.0.1/docs/usage.md#バックアップと復旧)を参照してください。初期化すると保存した設定とペアリング情報が消えます。
+左右がどうしてもつながらない場合のみ、[バックアップと復旧](https://github.com/kumamuk-git/zmk-config-roBa/blob/main/docs/usage.md#バックアップと復旧)を参照してください。初期化すると保存した設定とペアリング情報が消えます。
 
 ### DYA Studio に接続できない、またはロックが解除できない
 
