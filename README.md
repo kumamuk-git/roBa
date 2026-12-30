@@ -19,7 +19,7 @@ roBaは[keyball](https://github.com/Yowkees/keyball/)に影響を受けたワイ
 
 ## Firmware
 
-- [roBa v2.0.0 のダウンロード](https://github.com/kumamuk-git/zmk-config-roBa/releases/tag/v2.0.0) · [左右への書込み手順](doc/v4/buildguide_v4.md#5ファームウェアの書込み)
+- [roBa v2.0.1 のダウンロード](https://github.com/kumamuk-git/zmk-config-roBa/releases/tag/v2.0.1) · [左右への書込み手順](doc/v4/buildguide_v4.md#5ファームウェアの書込み)
 - [DYA Studio でキーマップを編集する手順](doc/v4/buildguide_v4.md#6キーマップの編集)
 - [ファームウェアのリポジトリ](https://github.com/kumamuk-git/zmk-config-roBa)
 
